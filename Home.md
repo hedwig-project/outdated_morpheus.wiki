@@ -44,13 +44,14 @@ Usa a autoridade certificadora criada para assinar o certificado gerado para o s
 * server.crt: Server certificate file
 
 Adicione em mosquitto.conf:
-`# MQTT over TLS
-listener 8883
-cafile /etc/mosquitto/certificates/ca.crt
-certfile /etc/mosquitto/certificates/server.crt
-keyfile /etc/mosquitto/certificates/server.key`
+`# MQTT over TLS  
+listener 8883  
+cafile /etc/mosquitto/certificates/ca.crt  
+certfile /etc/mosquitto/certificates/server.crt  
+keyfile /etc/mosquitto/certificates/server.key`  
 
-Gerar a chave para cada dispositivo: `openssl genrsa -out device001.key 2048`
+Gerar a chave para cada dispositivo: `openssl genrsa -out device001.key 2048`  
+
 
 Gera Certificate Sigining Request (CSR) para o dispositivo: `openssl req -new -key device001.key -out device001.csr`
 
