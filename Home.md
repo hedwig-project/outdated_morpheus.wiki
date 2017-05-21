@@ -1,6 +1,7 @@
-Welcome to the Morpheus wiki!
+Bem vindos ao Morpheus wiki!
 
-Para iniciar o Mosquitto Broker: mosquitto
+Para iniciar o Mosquitto Broker:
+sudo systemctl start mosquitto.service
 
 **MQTT**
 
@@ -11,7 +12,7 @@ Cada tópico deverá seguir a forma: hw/<HOUSE_LOCATION>/[sensors|actuators]/<NA
 Exemplo da criação de um client subscriber:
 mosquitto_sub -V mqttv311 -t hw/kitchen/sensors/temperature -d
 
--V: Versão do MQTT (v3.1.1) 
+-V: Versão do MQTT (v3.1.1)
 -t: Tópico
 -d: Debug mode
 
