@@ -44,7 +44,7 @@ Usa a autoridade certificadora criada para assinar o certificado gerado para o s
 * server.crt: Server certificate file
 
 Adicione em mosquitto.conf:
-`\# MQTT over TLS
+`# MQTT over TLS
 listener 8883
 cafile /etc/mosquitto/certificates/ca.crt
 certfile /etc/mosquitto/certificates/server.crt
